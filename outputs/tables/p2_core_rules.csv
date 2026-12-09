@@ -1,0 +1,9 @@
+rule,support,baskets,confidence,lift
+Tea  →  Sugar,0.2271,159,0.5977,1.6409
+Sugar  →  Tea,0.2271,159,0.6235,1.6409
+Bread  →  Milk,0.2229,156,0.6555,1.7314
+Milk  →  Bread,0.2229,156,0.5887,1.7314
+Rice  →  Beans,0.22,154,0.621,1.7113
+Beans  →  Rice,0.22,154,0.6063,1.7113
+Detergent  →  Soap,0.2186,153,0.5885,1.7235
+Soap  →  Detergent,0.2186,153,0.6402,1.7235

@@ -1,0 +1,5 @@
+employee,interest,method,recommended courses
+E003,Cybersecurity network security risk,Department baseline,Cloud Operations Level 4 | Data Analytics Level 4 | Security Level 1
+E003,Cybersecurity network security risk,Content-based (TF-IDF),Security Level 1 | Security Level 3 | Cloud Operations Level 4
+E005,Cloud systems administration deployment,Department baseline,Data Analytics Level 4 | Security Level 2 | Security Level 1
+E005,Cloud systems administration deployment,Content-based (TF-IDF),Cloud Operations Level 1 | Cloud Operations Level 3 | Data Analytics Level 4

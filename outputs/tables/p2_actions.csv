@@ -1,0 +1,4 @@
+rule,support,baskets,confidence,lift,proposed action
+Bread  →  Milk,0.223,156,0.655,1.73,Place bread and milk near each other (or a 'breakfast corner' with eggs); promote a bread + milk bundle.
+Detergent  →  Soap,0.219,153,0.588,1.72,Create a 'laundry & cleaning' bundle (detergent + soap) with a small discount; shelve them side by side.
+Rice  →  Beans,0.22,154,0.621,1.71,"Run a 'staple meal' combo (rice + beans, with cooking oil as an add-on) and place beans next to rice."

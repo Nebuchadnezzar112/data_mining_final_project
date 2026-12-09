@@ -1,0 +1,4 @@
+source,sale_lines,total_revenue_ugx,total_revenue_ugx_fmt
+"Raw CSV (pandas), valid lines",750,175622000,"175,622,000"
+"Staging table (SQL), valid lines",750,175622000,"175,622,000"
+Warehouse fact_sales,750,175622000,"175,622,000"

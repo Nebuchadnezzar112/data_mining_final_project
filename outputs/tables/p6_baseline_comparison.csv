@@ -1,0 +1,6 @@
+department,Content-based (TF-IDF),Department baseline,Popular baseline
+Finance,0.844,0.844,0.267
+HR,0.8,0.8,0.156
+IT,0.83,0.2,0.044
+Sales,0.867,0.867,0.0
+ALL EMPLOYEES,0.833,0.519,0.093

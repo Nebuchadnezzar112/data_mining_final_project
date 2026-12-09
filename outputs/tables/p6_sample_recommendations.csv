@@ -1,0 +1,19 @@
+employee_id,rank,course_id,course_title,level,hours,similarity,type,why
+E001,1,CR019,Reporting Level 4,Beginner,8,0.9351522975045913,match,"Matches your interest in dashboards, excel, reporting, sql."
+E001,2,CR007,Reporting Level 2,Intermediate,10,0.9351522975045913,match,"Matches your interest in dashboards, excel, reporting, sql."
+E001,3,CR023,Cloud Operations Level 4,Beginner,8,0.0,fallback,Fallback: no further course matches your interest; popular in your department/organisation.
+E002,1,CR002,Data Analytics Level 1,Beginner,6,0.8981950375792866,match,"Matches your interest in analysis, automation, data, python."
+E002,2,CR014,Data Analytics Level 3,Advanced,14,0.8981950375792866,match,"Matches your interest in analysis, automation, data, python."
+E002,3,CR023,Cloud Operations Level 4,Beginner,8,0.0,fallback,Fallback: no further course matches your interest; popular in your department/organisation.
+E003,1,CR003,Security Level 1,Beginner,6,0.9351522975045914,match,"Matches your interest in cybersecurity, network, risk, security."
+E003,2,CR015,Security Level 3,Advanced,14,0.9351522975045914,match,"Matches your interest in cybersecurity, network, risk, security."
+E003,3,CR023,Cloud Operations Level 4,Beginner,8,0.0,fallback,Fallback: no further course matches your interest; popular in your department/organisation.
+E004,1,CR004,Leadership Level 1,Beginner,6,0.9351522975045913,match,"Matches your interest in communication, leadership, management, project."
+E004,2,CR022,Leadership Level 4,Beginner,8,0.9351522975045913,match,"Matches your interest in communication, leadership, management, project."
+E004,3,CR023,Cloud Operations Level 4,Beginner,8,0.0,fallback,Fallback: no further course matches your interest; popular in your department/organisation.
+E005,1,CR005,Cloud Operations Level 1,Beginner,6,0.8758805031180467,match,"Matches your interest in administration, cloud, deployment, systems."
+E005,2,CR017,Cloud Operations Level 3,Advanced,14,0.8758805031180467,match,"Matches your interest in administration, cloud, deployment, systems."
+E005,3,CR020,Data Analytics Level 4,Beginner,8,0.0,fallback,Fallback: no further course matches your interest; popular in your department/organisation.
+E006,1,CR006,Marketing Analytics Level 1,Beginner,6,0.937453971323896,match,"Matches your interest in analytics, customer, marketing, sales."
+E006,2,CR024,Marketing Analytics Level 4,Beginner,8,0.937453971323896,match,"Matches your interest in analytics, customer, marketing, sales."
+E006,3,CR012,Marketing Analytics Level 2,Intermediate,10,0.937453971323896,match,"Matches your interest in analytics, customer, marketing, sales."
